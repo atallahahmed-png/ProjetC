@@ -1,0 +1,9 @@
+RANG	NOM		SCORE
+=========================
+=========================
+1	LINAA		45
+2	MOUNIA		30
+3	LLOUU		28
+4	KAMARA		25
+5	SELLEMM		25
+6	bouhmid		0
